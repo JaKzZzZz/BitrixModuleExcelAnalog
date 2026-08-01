@@ -1,0 +1,50 @@
+.excel-table-wrapper {
+	--excel-cell-width: 30px;
+	--excel-cell-height: 30px;
+	position: relative;
+}
+
+.excel-spreadsheet {
+	border-collapse: collapse;
+	border-spacing: 0;
+	position: relative;
+	border: 1px solid rgb(44, 44, 44);
+	background-color: rgb(236, 236, 236);
+}
+
+.excel-resize-preview {
+	position: absolute;
+	display: none;
+	pointer-events: none;
+	border: 2px solid gray;
+	box-sizing: border-box;
+	z-index: 9999;
+}
+
+.excel-cell {
+	height: var(--excel-cell-height);
+	width: var(--excel-cell-width);
+	border: 1px solid black;
+	padding-left: 2px;
+	padding-right: 2px;
+	position: relative;
+	font-family: Calibri, Arial, sans-serif;
+	box-sizing: border-box;
+}
+
+.excel-header-cell {
+	text-align: center;
+	background-color: rgb(24, 15, 15);
+	color: white;
+	font-weight: bold;
+}
+
+.excel-resize-handle {
+	position: absolute;
+	width: 8px;
+	height: 8px;
+	right: -4px;
+	bottom: -4px;
+	background: black;
+	cursor: se-resize;
+}
